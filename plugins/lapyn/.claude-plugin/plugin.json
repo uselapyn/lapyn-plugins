@@ -1,7 +1,7 @@
 {
   "name": "lapyn",
   "displayName": "Lapyn (Staging)",
-  "version": "0.3.2+staging.50c694c27205",
+  "version": "0.3.3+staging.8ed5c54fcdce",
   "description": "Lapyn lets Claude create and evolve structured UI designs, from localized content to implementation-ready code.",
   "author": {
     "name": "Lapyn",
@@ -19,7 +19,6 @@
     "localization",
     "translation"
   ],
-  "icon": "./assets/icon.png",
   "privacyPolicyUrl": "https://lapyn.com/legal/privacy",
   "termsOfServiceUrl": "https://lapyn.com/legal/terms"
 }

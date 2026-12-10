@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lapyn": {
+      "type": "http",
+      "url": "https://staging.lapyn.com/api/flow/v2/mcp"
+    }
+  }
+}
