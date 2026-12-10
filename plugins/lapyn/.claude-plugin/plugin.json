@@ -1,7 +1,7 @@
 {
   "name": "lapyn",
   "displayName": "Lapyn",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Lapyn lets Claude create and evolve structured UI designs, from localized content to implementation-ready code.",
   "author": {
     "name": "Lapyn",
@@ -12,7 +12,6 @@
   "repository": "https://github.com/uselapyn/lapyn-plugins",
   "license": "Apache-2.0",
   "keywords": ["lapyn", "design", "ui", "prototyping", "localization", "translation"],
-  "icon": "./assets/icon.png",
   "privacyPolicyUrl": "https://lapyn.com/legal/privacy",
   "termsOfServiceUrl": "https://lapyn.com/legal/terms"
 }
